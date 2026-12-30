@@ -22,6 +22,13 @@ One player opens *Play with friends* and creates a room. The others type in the 
 Players in a room connect to each other directly where possible, which is faster. This means that the players in your room can see your IP address, so share the code only with people you know. macOS may ask whether the game may find devices on your local network: allow it to play with friends in the same home.
 
 ## About
-A free, unofficial fan project. Not connected with, endorsed by or sponsored by Lime, the University of Wisconsin–Milwaukee, the City of Milwaukee or any other organisation named or shown in it. The people in the game are invented. Many details of buildings and streets are estimated. The insides of buildings are invented and do not show the real rooms.
+A free, unofficial fan project. Not connected with, endorsed by or sponsored by Lime, the University of Wisconsin–Milwaukee, the City of Milwaukee or any other organisation named or shown in it. The people in the game are invented. Many details of buildings and streets are estimated. Private homes and most other buildings have invented insides.
+
+**Insides of the campus and landmark buildings.** 77 public buildings follow what public sources say about them. How exact that is differs:
+- *After published floor plans or maps (whole building or some floors):* Student Union, Golda Meir Library, Lubar Hall, Kenwood Interdisciplinary Research Complex, the ground floors of Lapham Hall and EMS, the Sandburg towers, the Art Museum, Discovery World and City Hall.
+- *Main rooms after public descriptions and photos, their exact places estimated:* most other campus halls, the Pabst and Oriental theatres, the Courthouse, the arena, churches and others.
+- *Estimated:* upper office floors, side rooms, and everything for which nothing is published.
+
+Do not use the game to find your way in a real building.
 
 Credits: map data © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright). Terrain heights: Mapzen/AWS Terrain Tiles, using USGS 3DEP data. Human base meshes, skins and hair: MakeHuman Community (CC0). Made with [Godot Engine](https://godotengine.org/license) and Blender.
